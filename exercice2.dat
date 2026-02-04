@@ -1,0 +1,23 @@
+
+param n := 2;
+param m := 3;
+
+# Prix de vente
+param p :=
+1 1500000   # Escalier A
+2 1000000 ; # Escalier B
+
+# Temps requis par employé
+param T :=
+[1,1] 1  [1,2] 2
+[2,1] 2  [2,2] 1
+[3,1] 1  [3,2] 3 ;
+
+# Temps disponible par employé
+param Tmax :=
+1 24
+2 45
+3 30 ;
+
+end;
+Overwriting exercice2.dat

@@ -1,0 +1,29 @@
+
+param n := 3;
+
+param u :=
+1 3000   # chaise
+2 3      # banc
+3 5000 ; # table
+
+param M :=
+1 1.2    # chaise
+2 1.7    # banc
+3 1.2 ;  # table
+
+param S :=
+1 0.8    # chaise
+2 0      # banc
+3 2.3 ;  # table
+
+param T :=
+1 2      # chaise
+2 3      # banc
+3 4.5 ;  # table
+
+param Mmax := 1000;
+param Smax := 1200;
+param Tmax := 2000;
+
+end;
+Overwriting exercice1.dat
